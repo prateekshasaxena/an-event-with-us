@@ -14,6 +14,7 @@
     DURATION_MS: 8000,
     EYEBROW: 'An Event With Us wishes you',
     TITLE: 'Merry Christmas',
+    // SUBTITLE: '& a Happy New Year 2027',
     WISH: 'May your season sparkle with warm lights, loved ones close by, and celebrations worth remembering.',
     SIGNOFF: 'Plan · Create · Celebrate',
     SKIP: 'Enter website'
@@ -287,7 +288,7 @@
     '<div class="box">' + tree() +
     '<div class="eb">' + CONFIG.EYEBROW + '</div>' +
     '<h2>' + CONFIG.TITLE + '</h2>' +
-    '<p class="sub">' + CONFIG.SUBTITLE + '</p>' +
+    // '<p class="sub">' + CONFIG.SUBTITLE + '</p>' +
     '<p class="wish">' + CONFIG.WISH + '</p>' +
     '<div class="sign">' + CONFIG.SIGNOFF + '</div></div>' +
     '<button type="button">' + CONFIG.SKIP + ' &rarr;</button>';
