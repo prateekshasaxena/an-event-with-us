@@ -4,13 +4,14 @@
    It stops by itself after END_DATE, so it can stay on the site.
    Also shows a small Santa that follows the mouse on the home page all season.
    Test any time by adding ?xmas=preview to the page address. */
+   
 (function () {
   'use strict';
 
   /* ---------- Easy settings ---------- */
   var CONFIG = {
     START_DATE: '2026-12-20T00:00:00+05:30',
-    END_DATE: '2027-01-01T23:59:59+05:30',
+    END_DATE: '2026-12-26T23:59:59+05:30',
     DURATION_MS: 8000,
     EYEBROW: 'An Event With Us wishes you',
     TITLE: 'Merry Christmas',
