@@ -21,19 +21,12 @@
   };
 
   /* ---------- When to show ---------- */
-  var KEY = 'aewu_xmas_seen_2026';
   var forced = window.AEWU_XMAS_PREVIEW === true || /[?&]xmas=preview\b/.test(location.search);
-  var isHome = /^\/(index\.html?)?$/i.test(location.pathname);
+  var isHome = /(^|\/)(index\.html?)?$/i.test(location.pathname);
   var now = Date.now();
   var inSeason = forced || (isHome && now >= Date.parse(CONFIG.START_DATE) && now <= Date.parse(CONFIG.END_DATE));
   if (!inSeason) return;
   santaCursor();
-  if (!forced) {
-    try {
-      if (sessionStorage.getItem(KEY)) return;
-      sessionStorage.setItem(KEY, '1');
-    } catch (e) { /* storage blocked: still show */ }
-  }
 
   function santaCursor() {
     if (!window.matchMedia || !matchMedia('(hover: hover) and (pointer: fine)').matches) return;
