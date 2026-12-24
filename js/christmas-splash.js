@@ -14,7 +14,7 @@
     DURATION_MS: 8000,
     EYEBROW: 'An Event With Us wishes you',
     TITLE: 'Merry Christmas',
-    SUBTITLE: '& a Happy New Year 2027',
+    // SUBTITLE: '& a Happy New Year 2027',
     WISH: 'May your season sparkle with warm lights, loved ones close by, and celebrations worth remembering.',
     SIGNOFF: 'Plan · Create · Celebrate',
     SKIP: 'Enter website'
